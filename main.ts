@@ -10,11 +10,14 @@ const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 // oceans, then spends the first six hours trapped in an aeroplane
 // (a "metal tube") breathing recycled air beside a man clipping his
 // toenails — a specific traveller grievance, then the one-star verdict.
-// Two sentences, alien-tourist voice, no stock phrases.
+// Two sentences, alien-tourist voice, no stock phrases. Revision: the
+// verdict line was tightened from "Beautiful water, worst waiting room
+// in the galaxy — one star." to the punchier "Great water — worst
+// waiting room in the galaxy, one star."
 const MAX_CHARS = 250;
 
 const LINE =
-  'I crossed nine light-years for Earth\u2019s famous blue oceans, then spent six hours trapped in a metal tube breathing recycled air beside a man clipping his toenails. Beautiful water, worst waiting room in the galaxy \u2014 one star.';
+  'I crossed nine light-years for Earth\u2019s famous blue oceans, then spent six hours trapped in a metal tube breathing recycled air beside a man clipping his toenails. Great water \u2014 worst waiting room in the galaxy, one star.';
 
 const sentences = LINE.split(/[.!?]+/).filter((s) => s.trim().length > 0).length;
 if (
